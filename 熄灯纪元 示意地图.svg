@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" font-family="Songti SC, STSong, Noto Serif CJK SC, Noto Sans CJK SC, serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1016"/>
+      <stop offset="0.55" stop-color="#16242c"/>
+      <stop offset="1" stop-color="#1e3a40"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2622"/>
+      <stop offset="0.45" stop-color="#5a4630"/>
+      <stop offset="1" stop-color="#7a5a36"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.92"/>
+      <stop offset="0.7" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="0.5" cy="1" r="0.65">
+      <stop offset="0" stop-color="#e08a3c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e08a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tower" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd08a" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#f09a3e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f09a3e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ash" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="10" height="10" fill="#6b6966"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#8d8a86" stroke-width="2"/>
+    </pattern>
+    <clipPath id="landClip">
+      <path id="landPath" d="M120,230 C110,170 170,120 250,110 C330,95 400,70 480,80 C560,90 610,60 690,70 C780,80 850,60 930,90 C1010,115 1080,150 1095,220 C1110,290 1070,330 1085,390 C1100,450 1060,500 990,515 C930,528 900,560 840,560 C780,560 750,530 690,540 C630,550 600,590 530,585 C460,580 430,545 370,550 C300,556 260,590 200,570 C140,550 120,500 110,440 C100,380 130,330 115,290 C108,265 122,250 120,230 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- 海洋 -->
+  <rect width="1200" height="820" fill="url(#sea)"/>
+  <rect width="1200" height="820" fill="url(#ember)"/>
+
+  <!-- 大陆 -->
+  <use href="#landPath" fill="url(#land)" stroke="#a8875a" stroke-width="2.5"/>
+
+  <g clip-path="url(#landClip)">
+    <!-- 烬原：大陆西半部 -->
+    <path d="M100,300 C230,280 330,300 420,330 C470,350 500,420 490,480 C480,540 520,580 560,600 L100,620 Z" fill="url(#ash)" opacity="0.85"/>
+    <path d="M100,300 C230,280 330,300 420,330 C470,350 500,420 490,480 C480,540 520,580 560,600" fill="none" stroke="#c9c5bf" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <!-- 永夜之地 -->
+    <rect x="0" y="0" width="1200" height="300" fill="url(#night)"/>
+  </g>
+
+  <!-- 永夜线 -->
+  <path d="M95,250 C260,235 420,262 600,248 C780,236 940,258 1110,246" fill="none" stroke="#7fa7c9" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <g fill="#7fa7c9">
+    <path d="M330,262 l0,26 l-7,-8 m7,8 l7,-8" stroke="#7fa7c9" stroke-width="2.5" fill="none"/>
+    <path d="M870,262 l0,26 l-7,-8 m7,8 l7,-8" stroke="#7fa7c9" stroke-width="2.5" fill="none"/>
+  </g>
+  <text x="600" y="232" fill="#a9c6df" font-size="17" text-anchor="middle" letter-spacing="2">永 夜 线（逐年南移）</text>
+
+  <!-- 暖塔链：地热裂谷 -->
+  <path d="M175,455 C300,440 420,470 540,452 C660,434 780,466 900,450 C970,441 1020,452 1060,446" fill="none" stroke="#3a1d10" stroke-width="9" stroke-linecap="round"/>
+  <path d="M175,455 C300,440 420,470 540,452 C660,434 780,466 900,450 C970,441 1020,452 1060,446" fill="none" stroke="#c2562a" stroke-width="2.5" stroke-linecap="round"/>
+  <g>
+    <circle cx="230" cy="448" r="16" fill="url(#tower)" opacity="0.35"/>
+    <circle cx="350" cy="452" r="16" fill="url(#tower)" opacity="0.35"/>
+    <circle cx="560" cy="450" r="22" fill="url(#tower)"/>
+    <circle cx="680" cy="442" r="22" fill="url(#tower)"/>
+    <circle cx="800" cy="460" r="22" fill="url(#tower)"/>
+    <circle cx="910" cy="449" r="22" fill="url(#tower)"/>
+    <circle cx="1020" cy="448" r="22" fill="url(#tower)"/>
+    <g fill="#ffe2b0">
+      <rect x="557" y="440" width="6" height="14"/><rect x="677" y="432" width="6" height="14"/>
+      <rect x="797" y="450" width="6" height="14"/><rect x="907" y="439" width="6" height="14"/>
+      <rect x="1017" y="438" width="6" height="14"/>
+    </g>
+    <g fill="#55504a">
+      <rect x="227" y="440" width="6" height="14"/><rect x="347" y="444" width="6" height="14"/>
+    </g>
+  </g>
+  <text x="790" y="500" fill="#f2b874" font-size="22" text-anchor="middle" letter-spacing="4">暖 塔 链</text>
+  <text x="790" y="522" fill="#d9a36a" font-size="13" text-anchor="middle">金日纪 · 地热裂谷上的巨人高塔，余烬纪人类的生命线</text>
+
+  <!-- 龙脊 -->
+  <path d="M830,300 L850,330 L866,312 L884,348 L900,326 L918,362 L934,340 L952,378 L968,356 L986,394 L1000,372 L1014,410" fill="none" stroke="#e6dcc8" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#e6dcc8" stroke-width="1.6">
+    <line x1="850" y1="330" x2="838" y2="342"/><line x1="884" y1="348" x2="872" y2="362"/>
+    <line x1="918" y1="362" x2="906" y2="376"/><line x1="952" y1="378" x2="940" y2="392"/>
+    <line x1="986" y1="394" x2="974" y2="408"/>
+  </g>
+  <text x="975" y="318" fill="#efe6d4" font-size="22" letter-spacing="4">龙 脊</text>
+  <text x="975" y="338" fill="#cfc4ae" font-size="13">赤日纪 · 坠龙的骸骨</text>
+
+  <!-- 主角的小镇 -->
+  <g transform="translate(950,418)">
+    <path d="M0,-11 L3,-3 L11,-3 L5,2 L7,10 L0,5 L-7,10 L-5,2 L-11,-3 L-3,-3 Z" fill="#fff1c8" stroke="#3a2a18" stroke-width="1"/>
+  </g>
+  <text x="900" y="416" fill="#fff1c8" font-size="14" text-anchor="end">主角的小镇</text>
+  <text x="900" y="433" fill="#d8ccb2" font-size="12" text-anchor="end">（古战场之上）</text>
+
+  <!-- 星台高原 -->
+  <path d="M600,330 C630,312 700,310 735,326 C765,340 760,372 728,382 C690,394 630,390 606,372 C586,358 584,340 600,330 Z" fill="#6e5a84" fill-opacity="0.55" stroke="#b9a3d6" stroke-width="1.5"/>
+  <g fill="#e6d8ff">
+    <circle cx="640" cy="345" r="2"/><circle cx="668" cy="336" r="2.5"/><circle cx="700" cy="350" r="2"/><circle cx="722" cy="340" r="1.6"/><circle cx="684" cy="366" r="1.8"/>
+  </g>
+  <text x="668" y="410" fill="#d9c8f2" font-size="19" text-anchor="middle" letter-spacing="3">星台高原</text>
+  <text x="668" y="428" fill="#bfaed8" font-size="12" text-anchor="middle">紫日纪 · 承明院总部</text>
+
+  <!-- 烬原文字与灰炉 -->
+  <text x="270" y="370" fill="#f1efea" font-size="26" text-anchor="middle" letter-spacing="8">烬 原</text>
+  <text x="270" y="394" fill="#e2dfda" font-size="13" text-anchor="middle">灰日纪 · 灰烬之灾的废土，终年落灰</text>
+  <g fill="#2b2b2b" stroke="#d8d4ce" stroke-width="1.2">
+    <rect x="452" y="400" width="12" height="12"/><rect x="474" y="500" width="12" height="12"/><rect x="420" y="352" width="12" height="12"/>
+  </g>
+  <text x="400" y="540" fill="#e2dfda" font-size="12" text-anchor="middle">■ 灰炉 · 继光派据点</text>
+
+  <!-- 永夜之地 -->
+  <text x="600" y="150" fill="#8fa3b5" font-size="30" text-anchor="middle" letter-spacing="12">永 夜 之 地</text>
+  <text x="600" y="178" fill="#7a8d9e" font-size="14" text-anchor="middle">长夜之民</text>
+  <g fill="#9fb4c8" opacity="0.7">
+    <circle cx="380" cy="160" r="2"/><circle cx="460" cy="190" r="1.5"/><circle cx="790" cy="165" r="2"/><circle cx="860" cy="195" r="1.5"/>
+  </g>
+
+  <!-- 慢潮海 -->
+  <g fill="none" stroke="#5fa3a3" stroke-width="1.4">
+    <circle cx="640" cy="705" r="10"/>
+    <circle cx="640" cy="705" r="24" stroke-opacity="0.75"/>
+    <circle cx="640" cy="705" r="42" stroke-opacity="0.5"/>
+    <circle cx="640" cy="705" r="64" stroke-opacity="0.3"/>
+  </g>
+  <text x="640" y="710" fill="#bfe7e2" font-size="12" text-anchor="middle">沉城</text>
+  <text x="400" y="680" fill="#9fd3cd" font-size="26" text-anchor="middle" letter-spacing="8">慢 潮 海</text>
+  <text x="400" y="704" fill="#86bcb6" font-size="13" text-anchor="middle">青日纪 · 越近沉没的首都，时间流得越慢</text>
+
+  <!-- 余烬方向 -->
+  <text x="1010" y="760" fill="#e9a35e" font-size="14" text-anchor="middle">↑ 余烬之光来自南方</text>
+
+  <!-- 指北针 -->
+  <g transform="translate(1110,80)">
+    <circle r="30" fill="none" stroke="#a8875a" stroke-width="1.2"/>
+    <path d="M0,-26 L7,0 L0,-6 L-7,0 Z" fill="#e6dcc8"/>
+    <path d="M0,26 L7,0 L0,6 L-7,0 Z" fill="#6d5a40"/>
+    <text y="-36" fill="#e6dcc8" font-size="14" text-anchor="middle">北</text>
+  </g>
+
+  <!-- 标题 -->
+  <text x="40" y="58" fill="#e8d6b4" font-size="30" letter-spacing="6">熄灯纪元 · 示意地图</text>
+  <text x="42" y="84" fill="#b9a789" font-size="14">余烬纪 · 唯一的大陆</text>
+
+  <!-- 图例 -->
+  <g transform="translate(40,740)" font-size="13" fill="#d9c9aa">
+    <line x1="0" y1="0" x2="28" y2="0" stroke="#7fa7c9" stroke-width="2.5" stroke-dasharray="8 5"/>
+    <text x="36" y="5">永夜线</text>
+    <line x1="110" y1="0" x2="138" y2="0" stroke="#c2562a" stroke-width="3"/>
+    <text x="146" y="5">地热裂谷</text>
+    <circle cx="240" cy="0" r="9" fill="url(#tower)"/>
+    <text x="254" y="5">运转中的暖塔</text>
+    <rect x="356" y="-6" width="6" height="12" fill="#55504a"/>
+    <text x="370" y="5">已熄灭的暖塔</text>
+    <text x="0" y="34" fill="#9c8b6e" font-size="12">示意图，比例与形状待定</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphOWY5NTdhMS0yNzE5LTRkZDMtODA1YS1jMzk5YjQwZmQyMGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLwT8rC2f6NBu8zOq5h7C0kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MGU4NWQ2MS00MzBiLTQ5ZWMtYWVjZi1mYzJkMzk2MTQ2YTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoEmwb6y/3ANmj3diFjv27OAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg3SHzE5Q8ALry2omh109RyfGlHZnky7OIsszTBQwVctmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNpfHQDHYF8os34b5JnxIJMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFLKYUgS9GE3slNZwAH2ZiG4rDoaKBfW++g96pA1ieEhZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSWSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE5Zjk1N2ExLTI3MTktNGRkMy04MDVhLWMzOTliNDBmZDIwYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdjY2U2ZTlhLWVlYzktNDQyNy05OTZjLTBlZjE5YTFiY2UxNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDdIfMTlDwAuvLaiaHXT1HJ8aUdmeTLs4iyzNMFDBVy2aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg2laB6HndwLf6yLfOVGCM/em98LrvaoTGhxrtFZ8ygaeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggllYRXtUdvpCQx43zP8db0Kaebrmpapquu8ZJ0Wpmu8B0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNjB4J4VCEiwUpVNJdPgI5CaAqOSynjkqGYVsbN9uFU3vISroO/M1occRMP4mOoscx2V1jGyeJZ6ORTxtW6LGKE=</c2pa:manifest></metadata></svg>
